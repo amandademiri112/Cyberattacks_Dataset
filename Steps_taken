@@ -1,14 +1,14 @@
-**Data Acquisition**
+Data Acquisition
 - Obtain cyberattacks dataset CSV.
 - Import the dataset into MySQL.
 
-**Database Development**
+Database Development
 - Creat the Cyberattacks database.
 - Examined the imported table structure.
 - Established a separate table for cleaned and transformed data.
 - Preserved the original imported table for reference.
 
-**Data Preparation**
+Data Preparation
 - Investigated missing and incomplete values.
 - Checked for duplicate attack IDs.
 - Validated numeric columns before conversion.
@@ -17,7 +17,7 @@
 - Converted timestamp values into DATETIME format where possible.
 - Compared original and cleaned record counts.
 
-**SQL Analysis**
+SQL Analysis
 - Analysed the distribution of attacks across destination countries.
 - Investigated source countries associated with UK-targeted attacks.
 - Identified frequently recorded attack types.
@@ -26,13 +26,13 @@
 - Compared machine-learning detection labels and confidence scores.
 - Investigated combinations of source countries, attack types and affected systems.
 
-**Intelligence Assessment**
+Intelligence Assessment
 - Consolidated the findings from the SQL analysis.
 - Identified recurring patterns and notable observations.
 - Considered the potential significance of the findings.
 - Evaluated data limitations and intelligence gaps.
 
-**Final Presentation**
+Final Presentation
 - Organised the analysis into key findings.
 - Developed an intelligence-style assessment.
 - Presented the results in a clear and structured format.

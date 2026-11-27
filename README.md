@@ -103,4 +103,4 @@ From an intelligence perspective, additional research into the recorded source c
 
 [SQL Code](SQL_Code/CyberAttacksAnalysis.sql)
 
-###### Original dataset available in repository
+###### Raw dataset available in repository
